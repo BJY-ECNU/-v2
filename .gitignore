@@ -1,0 +1,41 @@
+# Secrets & Local Credentials (NEVER commit)
+.env
+.env.*
+config.local.*
+secrets/
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# C++ / CMake / Build
+build/
+cmake-build-*/
+*.obj
+*.o
+*.exe
+*.dll
+*.so
+*.pdb
+
+# Large Market Data & Logs
+data/
+*.parquet
+*.csv
+*.h5
+*.db
+*.log
+logs/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
